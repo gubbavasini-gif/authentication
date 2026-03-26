@@ -1,0 +1,50 @@
+import enum
+from enum import Enum
+
+
+class EscrowStatus(str, Enum):
+    CREATED = "CREATED"
+    PAYMENT_PENDING = "PAYMENT_PENDING"
+    DEPOSITED = "DEPOSITED"
+    REPORT_SHARED = "REPORT_SHARED"
+    BUYER_CONFIRMED = "BUYER_CONFIRMED"
+    SELLER_CONFIRMED = "SELLER_CONFIRMED"
+    READY_FOR_RELEASE = "READY_FOR_RELEASE"
+    RELEASED = "RELEASED"
+    REFUNDED = "REFUNDED"
+    FORFEITED = "FORFEITED"
+    DISPUTED = "DISPUTED"
+    RESOLVED = "RESOLVED"
+
+
+class PaymentStatus(str, Enum):
+    ORDER_CREATED = "ORDER_CREATED"
+    PAID = "PAID"
+    FAILED = "FAILED"
+    CANCELLED = "CANCELLED"
+
+
+class AdminAction(str, Enum):
+    RELEASE = "RELEASE"
+    REFUND = "REFUND"
+    PARTIAL = "PARTIAL"
+
+class UserRole(str, enum.Enum):
+    BUYER = "BUYER"
+    SELLER = "SELLER"
+
+
+class ClauseType(str, enum.Enum):
+    TOKEN = "TOKEN"
+    POSSESSION = "POSSESSION"
+    PAYMENT_SCHEDULE = "PAYMENT_SCHEDULE"
+    PENALTY = "PENALTY"
+    DISPUTE = "DISPUTE"
+    GENERAL = "GENERAL"
+
+
+class AgreementStatus(str, enum.Enum):
+    DRAFT = "DRAFT"
+    BUYER_SIGNED = "BUYER_SIGNED"
+    SELLER_SIGNED = "SELLER_SIGNED"
+    FULLY_SIGNED = "FULLY_SIGNED"

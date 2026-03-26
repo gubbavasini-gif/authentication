@@ -1,0 +1,24 @@
+SALE AGREEMENT (TELANGANA)
+
+This Sale Agreement is made on {{date}} between:
+
+Seller: {{seller_name}}
+Buyer: {{buyer_name}}
+
+PROPERTY DETAILS:
+Address: {{property_address}}
+
+FINANCIAL DETAILS:
+Total Sale Consideration: ₹{{total_price}}
+Token Advance Amount: ₹{{token_amount}}
+
+{{dynamic_clauses}}
+
+TERMS:
+1. The Buyer agrees to pay the balance amount as agreed.
+2. The Seller agrees to transfer ownership upon full payment.
+3. Jurisdiction: Telangana Courts.
+
+SIGNATURES:
+Seller Signature: __________
+Buyer Signature: __________

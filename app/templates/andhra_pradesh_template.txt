@@ -1,0 +1,25 @@
+SALE AGREEMENT (ANDHRA PRADESH)
+
+This Sale Agreement is made on {{date}} between:
+
+Seller: {{seller_name}}
+Buyer: {{buyer_name}}
+
+PROPERTY DETAILS:
+Address: {{property_address}}
+
+FINANCIAL DETAILS:
+Total Sale Consideration: ₹{{total_price}}
+Token Advance Amount: ₹{{token_amount}}
+
+{{dynamic_clauses}}
+
+TERMS:
+1. The Buyer agrees to pay the balance amount as agreed.
+2. The Seller agrees to execute the Sale Deed upon receipt of full consideration.
+3. The property falls under the jurisdiction of Andhra Pradesh Courts.
+4. All statutory compliances under Andhra Pradesh law shall be followed.
+
+SIGNATURES:
+Seller Signature: __________
+Buyer Signature: __________
